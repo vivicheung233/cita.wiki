@@ -82,7 +82,7 @@ docker-compose.yaml.1                            100%[==========================
 docker-compose run admin
 ```
 
-生成配置很顺利，唯一的问题就是日志内容太多，等待时间比较长：
+生成配置很顺利，唯一的问题就是日志内容略多，等待时间较长：
 
 ```
 cpt@cryptape-server:~/cita$ docker-compose run admin
@@ -783,7 +783,7 @@ WARN: remember then delete all privkey files!!!
 docker-compose up node0 node1 node2 node3
 ```
 
-第一次出现了 error，扫除了痕迹之后，顺利进行，4个节点启动了，每个块等待时间为3秒左右，由于网络环境稍有延迟，唯一的问题还是日志内容太多，总的来说，nice：
+第一次出现了 error，扫除了痕迹之后，顺利进行，4个节点启动，观察了一下，每个块等待时间为 3-4 秒左右，由于网络环境稍有延迟，存在的问题还是日志内容稍多，总的来说，nice：
 
 ```
 cpt@cryptape-server:~/cita$ docker-compose up node0 node1 node2 node3
