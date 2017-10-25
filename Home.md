@@ -43,11 +43,11 @@ cd cita
 scripts/build_image_from_source.sh
 ``` 
 
-由于我的电脑内存不足，无法安装 docker，所以直接连入了我们内网的服务器，未安装 docker，也省去了获取 CITA 镜像这一步，直接进行到最后一步
+由于我的电脑内存不足，无法安装 docker，所以直接连入了我们内网的服务器，未安装 docker 及 docker-compose，也省去了获取 CITA 镜像这一步，直接进行到最后一步
 
-* 不同测试环境对性能测试会产生较大影响，本次测试环境为：
-* 宿主机：macOS Sierra 10.12.6, Intel Core i5 1.6GHz， 2GB 1333 MHz DDR3
-* Docker 容器：Linux 4.8.0 x86_64，Cpu 核数 8，内存 8 GB
+> 不同测试环境对性能测试会产生较大影响，本次测试环境为：<br />
+> 宿主机：macOS Sierra 10.12.6, Intel Core i5 1.6GHz， 2GB 1333 MHz DDR3<br />
+> Docker 容器：Linux 4.8.0 x86_64，Cpu 核数 8，内存 8 GB
 
 # 使用 docker-compose 部署 cita
 
